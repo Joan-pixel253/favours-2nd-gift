@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        .row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 20px; }
+        .row .will { width: 200px; max-width: 80%; height: auto; max-height: none; }
+        .letter { position: relative; width: 340px; max-width: 95%; }
+        .letter img { display: block; width: 100%; max-width: 100%; height: auto; max-height: none; }
+        .letter .letter-text {
+            position: absolute;
+            top: 27%; left: 14%; width: 72%; height: 22%;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .letter .letter-text p {
+            max-width: none; margin: 0; padding: 0;
+            color: black; text-shadow: none; text-align: center;
+            font-size: clamp(10px, 3.2vw, 13px); line-height: 1.25;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+    <style>
+    .row .will { animation: float 2s ease-in-out infinite alternate; }
+    @keyframes float {
+        to { transform: translateY(-15px); }
+    }
+    .gift a { display: inline-block; margin: 10px; }
+</style>
+</head>
+<body class="gift">
+    <h1>Happy Birthday/Happy New year mlll🥰</h1>
+
+    <div class="row">
+        <img class="will" src="will.png" alt="surprise gift">
+
+        <div class="letter">
+            <img src="envelope.png" alt="envelope">
+            <div class="letter-text">
+                <p>I've Known you for about 2 years now
+                    and we have gotten so close you are
+                    one of my favourite people i can't
+                    even go a day without talking to,
+                    i love you so much, and i hope
+                    you enjoy your birthday❤️.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <h2>-Love J𓆩an
+    </h2>
+    <a href="more.html">One more thing... 🎁</a>
+    <a href="index.html">Back</a>
+</body>
+</html>
