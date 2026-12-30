@@ -5,3 +5,4 @@ This project was created out of urgency! One of my best friend's birthdays was a
 It was a simple project built using HTML and CSS, but it gave me an opportunity to use my coding skills creatively to make something personal and meaningful.
 Preview
 ![Favour's Gift Preview](favours-gift-preview.png)
+https://joan-pixel253.github.io/favours-2nd-gift/
